@@ -13,7 +13,7 @@
 
 ## 安装与使用
 
-1. 前提：电脑已安装并启用了 `FFXIV_ACT_Plugin` 与 `OverlayPlugin`（需一键直接发聊天再开 `PostNamazu`，不开会自动改为复制到剪贴板）。
+1. 前提：电脑已安装并启用了 `FFXIV_ACT_Plugin` 与 `OverlayPlugin`（需一键直接发聊天、多行宏与 SS 自动播报再开 `PostNamazu` 鲶鱼精邮差，不开会自动改为复制到剪贴板）。加载顺序无强制要求，放在鲶鱼精前面或后面都会通过本机端口自动连通。
 2. 从 [Releases](https://github.com/Laficia/RankAS-ACT/releases/latest) 下载 `RankAS-Helper-ACT-<版本>-SingleFile.zip`，解压后将 `RankAS.ACT.dll` 放到固定文件夹并在 ACT 插件列表中启用。
 3. 若之前装过旧版 `LiteralMapLink.ACT.dll`，请先移除以免重复注入。
 4. 切到 ACT 的「RankA/S Helper」标签页，点击 **「一键添加 A+S 双悬浮窗（推荐）」**。
