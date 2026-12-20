@@ -1,0 +1,16 @@
+{
+    "schema":  1,
+    "product":  "RankAS-ACT",
+    "version":  "2.2.0",
+    "releasedAt":  "2026-12-21T01:50:54.5093325+08:00",
+    "notes":  "A/S 独立双悬浮窗 + 远程 RSA-3072 签名自动更新（A 方式：发现新版提醒，下载验签后退出或重启替换）。",
+    "fileName":  "RankAS.ACT.dll",
+    "size":  3282432,
+    "sha256":  "5C2360874AB71223F64D852A7C42C8EE56B772C7F180FC5E05B141D1895B40A8",
+    "signature":  "kY2K3NJzyQ2BD9vYq0cuU+wIvQ47ABDuXfes1K8RHrYd9RwNm/9Tc4nZGOuCeMeEM9Ej5nAp+W2mXce2N1DsY5DJnSgfPtBkAGGFPvO+DDOIll4WL488L74yMQd2jQ90ghwH5s6X+3WGyQt/ZAxWDuzNDlIShboC+O+6zfMwDPTwFWEHpiDOeFATkx1H2yiIL+ehIaPlM8x4MLhe4FFJvtN3+y4pe17z8W4/gJY5c+a7qHnvght1570lb54rKcO9uxJbD0e4y5lvcNHcE+c9ookiLIF9nxqrEywZHYLOYonXFCwI97zX0FIAIjLvNt1Jd+zl6b+KS1mOnR7557HeBQzZohWERQOxSoHfNxzb6nmSxaXAr1WOTfwRjoD8UBLOJnuTVJrc7SCD5SRlEAGV0EuK7GKzDNpa72PJrXx1rjVsVkuA//KX8bZc0QX/z4ZM7QQaJRt6W6rSgZmU3WsXx5yrRyhugYjBnmNXoiHOVILFCWMDfDK35vCLSEUdRy0v",
+    "algorithm":  "RSA-3072-SHA256",
+    "downloadUrls":  [
+                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.2.0/RankAS.ACT.dll",
+                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.2.0/RankAS.ACT.dll"
+                     ]
+}
