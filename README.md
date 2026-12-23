@@ -5,10 +5,10 @@
 
 ## 主要功能
 
-- **A/S 独立双窗与双翼快捷悬浮条**：主窗左右并排弹出，另可单独开启 `RankA QuickBar` / `RankS QuickBar` 快捷悬浮条；支持从「功能」窗固定常用宏到底部停靠栏、右键快捷切换透明度，各窗口数据分片合并互不覆盖。
-- **卫月原版紧凑 ImGui 风格**：经典深色、澄澈蓝、典雅白三套主题；设置页分组卡片布局，主窗与快捷条统一背景透明度，狩猎地图支持底图透明度单独调节。
+- **A/S 独立双窗与双翼快捷悬浮条**：主窗左右并排弹出，另可单独开启 `RankA QuickBar` / `RankS QuickBar`；支持固定常用宏到底部停靠栏，精简右键菜单支持撤回、S 车添加/修改触发人和三档透明切换；堵车模式下换图首只自动显示「等待」并改发等待宏。
+- **卫月原版紧凑 ImGui 风格**：经典深色、澄澈蓝、典雅白三套主题；设置页分组卡片布局，主窗与快捷条共用背景透明度滑块，狩猎地图支持底图透明度单独调节。
 - **内置真 `<flag>` 自动偏移扫描**：连接游戏进程时按 PE 特征码自动定位消息解析与分线偏移，国服小更新通常无需重编插件。
-- **完整狩猎车与点位工具**：雀巢实时同步与 A 怪击杀核对、A 车自动播报（80%/30%）、堵车模式、动态 `<水晶坐标>` 转站宏、4A–7A 自动路线排序、「全部」标签右键筛选、47 图交互式狩猎地图、S 车带车倒计时与排队/分流胶囊、点位中心（狭缝 / 挂机 S / 奇里格 / SS 前置 18 图）、11 组中文 S 怪触发计数器，以及兼容原版/魔改版 HHT 与 Arank 的分享码导入导出。
+- **点位中心与完整狩猎工具**：点位中心整合为「狭缝点位 / 挂机点位（含奥山奇里格）/ SS 前置」三标签页，全模块统一熊站服务器排序（陆行鸟 → 猫小胖 → 莫古力 → 豆豆柴）；内置雀巢实时同步、A 车自动播报（80%/30%）、动态 `<水晶坐标>` 转站宏、47 图狩猎地图、11 组中文 S 怪触发计数器，以及兼容原版/魔改版 HHT 与 Arank 的分享码导入导出。
 - **远程签名自动更新**：启动后后台检查本仓库 `act-manifest.json`，发现新版只做提示，点击下载后强制校验大小、`SHA-256` 与 `RSA-3072` 数字签名，退出 ACT 时或点重启自动替换旧 DLL（车表和设置在 `%APPDATA%\ACT\RankAS-Helper\`，升级不丢失）。
 
 ## 安装与使用
@@ -26,7 +26,7 @@
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\build-release.ps1
 
 # 2. 用本机离线私钥签名并生成 act-manifest.json
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.3.0 -Notes "更新说明"
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.4.0 -Notes "更新说明"
 ```
 
 先将 `dist\RankAS.ACT.dll`、`dist\RankAS-Helper-ACT-<版本>-SingleFile.zip` 上传到对应的 Release 标签 `v<版本>` 并发布，再将 `dist\act-manifest.json` 推到本仓库 `main` 分支。  
