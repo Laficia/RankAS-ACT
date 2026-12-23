@@ -1,16 +1,16 @@
 {
     "schema":  1,
     "product":  "RankAS-ACT",
-    "version":  "2.2.3",
-    "releasedAt":  "2026-12-21T03:01:57.1373148+08:00",
-    "notes":  "修复分享码与原版/魔改版 HHT 及 Arank 网站的兼容问题（雀巢导出改为 Unknown、FirstSeenUtc 改为 RecordedAtUtc），并新增支持 Arank 明文 JSON 与批量包导入。",
+    "version":  "2.3.0",
+    "releasedAt":  "2026-12-23T21:30:42.8538498+08:00",
+    "notes":  "对齐卫月 1.0.0.93：新增双翼快捷悬浮条（支持固定宏与右键透明）、A 车自动播报（80%/30%）、堵车模式、动态最近大水晶转站宏、路线自动排序、「全部」右键筛选、设置页卡片重排及点位中心入车排序修复。",
     "fileName":  "RankAS.ACT.dll",
-    "size":  3293184,
-    "sha256":  "8C643D5928576C9D638C4EF2356BB8F86C7CD79DEE83FDE28EC7E890CE71038D",
-    "signature":  "K01qz7WFSkaI2QbNLL6b8w5qr6H4GeoG7EhIRZ2N2qrO+XkTkWnrJlU/UhfcaJGa3SFK/871yYZ0RbrgXitLvocnz8H8RU7EWVus4NsI/YdnGb/qcyaPWI6sYyRjOjbBg07QbO4lN86F9jaKypPC+tBoXmVUh7M0Sjt7ovAey8e5HNgOk9pvLLZ0snxLHDNSHkoS0pUIrZBNXV3VSRag+dwKC4EOXlgquXR0rv+xmEYNNKZ2osumk2EGjFbn4hRY4FN/0QHvDigCQ/c6ZLwlzHo8K9y1lIczdEBg9iqzGwSb7kSo1OBM3Daql4UvLTWpETTHHps4VHhCa+oo7ln+43XBx8ubZepHtW/YBDTbKHsP4cJFNkRWMJN3E/zRuagnr/DNB/kAK4bc0GlJkNkWKMyU8dRw92oRFy0rfw0/Z4xsE3CwhSQvMvtXlbt3kXh60+LZIz4DElB253ZTkSIRXMWnRpXmE2FIOYNesCRPQrAZ3c7e6DIyzG2JkTF1BuiT",
+    "size":  3340288,
+    "sha256":  "CFD132F788BE846EB9EE300B9CB0AD7050FF087F9D4155B7B4DDA7D02B04ED22",
+    "signature":  "vwyWixXW4AKMuDp8bZ9jFwXlm6NiAK+X51mfncHwAAkWZIx5sCDQBSMAbKea4w3GYprLphYNqGk9/J5BEchTwiH/MrRrwO5wUka/rcp2s+Q6bEFpdxxXp+p51o7W5b31V9LLkIMCI5S+PQ0kIxU1jEH+kGI6UUg5shioeaP6SkfEI6GG8ttVwpuU9xpJzM6a+osg3sbHfMo0ovr2KrXfFR9A3+7zUzBoTIIcqb34LHwZn18JSsfLvIvJJxidUqjdhiRi5Tm6EiVRWpQRf1tKW2K4sx1kK15fkHGVezU4UEtbZA/AnHgnDlHzul+devMu9z2qfGd+Uqf1M0k27wM6AV6igmSGySQCWL0+RAiEQrJ+4AypCs8r5mRNBA2c8cVPxlvWi/ILlRTrNncoXAKSjOTWl7ZieW33hn6/RQYehwhlJOmMBN0JOv6gGrroy1OEYN/KcBLxmrcKreMGz+LL+dgTE3/3HFxyhCyZKPwwQRiDzszgXllXo+za5B9YbRov",
     "algorithm":  "RSA-3072-SHA256",
     "downloadUrls":  [
-                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.2.3/RankAS.ACT.dll",
-                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.2.3/RankAS.ACT.dll"
+                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.3.0/RankAS.ACT.dll",
+                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.3.0/RankAS.ACT.dll"
                      ]
 }
