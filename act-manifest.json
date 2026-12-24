@@ -1,16 +1,16 @@
 {
     "schema":  1,
     "product":  "RankAS-ACT",
-    "version":  "2.12.0",
-    "releasedAt":  "2026-12-25T02:05:57.7692213+08:00",
-    "notes":  "S 触发窗新增当前地图 S 进闸（先熊后雀，15 分钟全服批量缓存，刚死显示红色未进闸）、按服务器与分线隔离计数、一键清空按钮；底部只留「寄了」按钮，S 怪现身自动 /e 播报出货，未进闸触发行为自动 /e 提示；隐藏分线与发送方式手动设置（默认自动），启动检查更新默认开启。若更新失败，请开启网络代理后重试。",
+    "version":  "2.13.0",
+    "releasedAt":  "2026-12-25T02:32:25.7304176+08:00",
+    "notes":  "出货与寄了默认弹出游戏原生蓝色对勾字幕，未进闸默认弹出红字报错字幕；有原生字幕不再发 /e，未就绪自动回退 /e \u003cse.x\u003e。默认音效：出货 \u003cse.10\u003e、寄了 \u003cse.6\u003e、未进闸 \u003cse.11\u003e。插件页「发送与联动」支持切换模式、换音效并在游戏内试听；覆盖后需重启一次游戏生效。若更新失败，请开启网络代理后重试。",
     "fileName":  "RankAS.ACT.dll",
-    "size":  3629056,
-    "sha256":  "60AB73665632A7CD805B9200AAF5BD4B07683AEF69446A0B0268C1CF874FEB92",
-    "signature":  "OoG0bt3e9U8htSOCivPj1lckM2SoXJf0HYmrHeINQFvgfwuSm7HnhXQJZaahlnBlCH0XjHGPTiepF9ylu/kkP3SpDSm8mq30moROKxivSNoni9S9LYFITjJfma+jnw/3giaHl5TuDdRPqRM8QPtLHLcCm366AL9vh+PW5pqiUU4d/D1Dp2tevkHy3fRbyez7AUGKpSk3Amoc2KMBznnJXwqgGFSnXIlzpIZg5CdijLrPKyXpSvoXFgqSTaep85Zl9wxT35HkjZj5VdpDoj6wUH2zu8eyMuWGybr/TqC3aD2XMfMNMzJAx/WESUCKtqZd6ez2xcaBBJU2ks7BH8BfjFOyH+6WTQD34MX1Lxs6w+CR9eUEVM194ezTH2VMEBE8zsJGdlPHf0VvxAgBFe5dWEsawmaTVH0u3+uQUY0qPWYYgQW6LgT6zgfQOmkaLhgeWoxR8KaHRjaZ8GEcOd4jU4dvCJ4Z/LyFOCpoa5BgTVaB/WhBBqj+gDaoAXsyXDNq",
+    "size":  3677696,
+    "sha256":  "42A6C58F544D2E02583C8727A8CF5C15D4483092E8CB780CACA5BDB6AC6B2770",
+    "signature":  "vjySUFvtEBwdi2iPXaGU15SLnGOwiyXsyP/wYOaAWZSlQPm1JvT93tJMkAWs2BPptO+XmoJVaZ5lHfmA1I+xqXprP1c9Fw5qdB23qTnmj0cPkOp0JUbdyypOh2Rztk2dOQeHLllLQ7sorw2y1RmlAkAkGw40u++4HHbb1pFubF1QMA0AhgshAdpDV1ceRIe63eDRtu+LIvcDS8lyG3yAzHDzSDisvytQ87/tWnUNX+HHH3T4eQkMDTDGq+6+iLsVp9SgzWvANa3WbHkyTmW4KHN8owJECz4+UijacXkMxhiOaLhxdP3quqL/1wmBFbMduNSTjQvB7V3juH4FTqzrIu/t32XYJDdJCBWLGiWm7toEyHevwxaloncErZR0HTPgEaLxoTsitY5tfiHgPF5RQ2a5q9yUwoHS0VtyGtZn4djJ0Rlx31N3KyJnYw//s5VTREKcA1d69Mjm3l3wXEVEVBZqAwtSFtM4O77qMJMr6dayF1cUe/qr06Ja+Npd8hRz",
     "algorithm":  "RSA-3072-SHA256",
     "downloadUrls":  [
-                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.12.0/RankAS.ACT.dll",
-                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.12.0/RankAS.ACT.dll"
+                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.0/RankAS.ACT.dll",
+                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.0/RankAS.ACT.dll"
                      ]
 }
