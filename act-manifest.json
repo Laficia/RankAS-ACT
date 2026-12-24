@@ -1,16 +1,16 @@
 {
     "schema":  1,
     "product":  "RankAS-ACT",
-    "version":  "2.6.0",
-    "releasedAt":  "2026-12-24T19:05:46.5317687+08:00",
-    "notes":  "对齐卫月 1.0.0.97：A 车打开录制时会从雀巢历史补全仍存活的旧点（4A 默认 7.5 小时，其他默认 24 小时，校验计时基线并排除已击杀），每 30 秒仍只刷实时接口；新增 30 分钟内已击杀 A 怪防复活。",
+    "version":  "2.7.0",
+    "releasedAt":  "2026-12-24T22:42:41.9678755+08:00",
+    "notes":  "整合单窗多模块与快速开关；设置移至插件页；默认蓝色皮肤；真 flag 默认自动绑定解析进程；点 × 真隐藏；更新失败请开代理。",
     "fileName":  "RankAS.ACT.dll",
-    "size":  3479552,
-    "sha256":  "109167BD09DA2C1AAD9D9745C6B23A6AA71016FA17EEE97EBB0C0B7F5F89BDAF",
-    "signature":  "N7iUXwjfjny1K0JddKG4qEn4GZysJmJwC4mZnlG5VDSELZZYyMK/DNixXiLw1gFD0rq9Ngc48nzz38IuUrfAXH6v3HnFDVum8qlS68VihK5Lsc4NOOyKI5tHolD7wiq07Qj+yjvVJFjU2Ue/81kiiLOP8Qs06q1ekBDH8MMdKoFFZTkZuyrihO1SG2Pg48uN0C4E9kLXPg4HaGTObXCfOMA+UjMlZSHdiKSVyETlOsOInIyhGXwEyq2BvEl27wdNs41jlcMHJrJi5zPocP81+RX3It0OsMeg2OIX31FSYmYqb/Oukvwz9IqxtPPtJlhAyGnATzJRCRYsWow3pBPBfi5gXLQZZ0QJ6PEteaYF0OtrviKsb1FKiU9pG+1EMmmo4Yxux1mjbsO/tnl814wQtW5N9GYhcjvRLvdWBmknfgGRScqWecEPSaMG+P/64oCUs37PQ8WQu49492Ukx5az0/GPl/YZjA/Gn9sa46g0SI4DNqmURt3lmhkFGHnxAnN0",
+    "size":  3493376,
+    "sha256":  "DF5A5A1ADB8723C99FE75415AF71F059C3847318D8D4F36D771B62BFB1B082C6",
+    "signature":  "i90kYpmfNQBd04o0LrRs+LJc4DU4VfD0sfAYUWqhgU4s5aZrWMuodwSkWoBnQx68kXGuVwUcVr2ZFeY8CRyIAp9xh7FnvzeHbPqjoj+3Lh4nkkGYkGcE/gGlAKmBj1h/XnWQayAHYkwOjk73B1wMSHoK3rpZ3xTuyfHLBnnm0Gts3ABGQckDdFNsgyQXgdfCXtCXCFuEsG7E+fSe8OoVfIUzu9o1Oth3Zec0Myac0xAzMG1vz8rWRa5Sshk5UvXdz6uI2WqQMQRa+3LWrHu73Es9bHhFVUEM4jw4Hdy1ZqEpmmR+xBKOBuCCS872JJDOBtsoXBJvc4UrkIGYdbH2sPQsczlcfo/mtUNAmzT62nCaFqQBhANK1Srga8dUQB67Bsd5c+Qof05fzQAKZXjkcqoaelZLey7C4I2Kf2uWDSl7JFl4uRCH7R5prtNkbDOhPfe9REL0Kxc5jCasUp37nBPd2bZkEeb0hMLdH8uMRjWzLreRUiysrTh753SO5Kx7",
     "algorithm":  "RSA-3072-SHA256",
     "downloadUrls":  [
-                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.6.0/RankAS.ACT.dll",
-                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.6.0/RankAS.ACT.dll"
+                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.7.0/RankAS.ACT.dll",
+                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.7.0/RankAS.ACT.dll"
                      ]
 }
