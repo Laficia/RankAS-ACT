@@ -1,16 +1,16 @@
 {
     "schema":  1,
     "product":  "RankAS-ACT",
-    "version":  "2.9.0",
-    "releasedAt":  "2026-12-24T23:26:13.5522292+08:00",
-    "notes":  "悬浮窗渲染改用局部脏检查消除吞点击与闪烁；提示框惰性计算与合成层定位；拖拽列宽/车序/标签帧合批不丢手；标签栏支持滚轮横滑；狩猎地图离屏缓存；桥接低延迟同步提速。",
+    "version":  "2.10.0",
+    "releasedAt":  "2026-12-24T23:52:42.7282176+08:00",
+    "notes":  "A/S 快捷条正式独立出来并默认自动添加（与主窗双通道实时同步选中怪/开怪时间/标死推进/宏）；快捷条底部停靠栏常驻「＋ 宏」，支持放入 10 种预设宏或自定义宏并左右拖动排序与右键管理；修复 S 快捷条窄宽下怪名被挤压隐藏问题。",
     "fileName":  "RankAS.ACT.dll",
-    "size":  3520000,
-    "sha256":  "4C3A52ABB59B7B947A947C2A1F4FCFB2925A9880D1D50416064D92B09AD6CED9",
-    "signature":  "ulgL90JQ15BxfsXXD6/VQGcXdiTgTIEs+P9d28pol0LTFeLRxLHIesJ7fn+5xNERRI8TluIWfSxnFwHrT5DQ/tzJjwp6YWgmPkPBtkOgE1oY6seudKOrHwZI/6pQn543SfnX3NOE59RHHWoCjizQQEpZmYyEwxghlm5DaUO+3dzliKwnIR+pHsxO7q5kedYz897u+DB3Fhijrl7YNuudZo/R0U7YHBQ0qz6B+gDsiCC2x6gsCEuTyqFJ1Reys0mJ0IXjhIdbNrW8PKaBNQe9CXZYn1JHIvqsXRPnXYstA3i++RjNP4VAwdSrsaNLNId6LQzsp39JIMEzVFuyCCugU5P+q0yq1zUP5tgmY5HhfTY3RpHRn65aOc9aGNnxRBPD3Z1G7Hr3XPkjOIYXR2D9aBemO9XHpxEilkpwNyLj6mRQA5WM/LyaKOOjpnnkAWSCRvQmsk2tRmrCcSYvEba+knaG9cQrinX+XM92t42wpL7CX58CcjBKiZxIikQONAHW",
+    "size":  3538432,
+    "sha256":  "ACFACE81EBED65292576DE4BB98E2F9F500FF424E1646CFF2F55C92D31EA2ED5",
+    "signature":  "jwozWcT/SWI8RXa6vK1a3x/pcM0vbedue6qzGCEZjaxuDWH8rHIArtIrSOdgHBgLlrEuz8aOOo4bDU6/0aeh0djz0av1/kM9u/FSaE9WVoO5sY65JT6zr7WFeglXnziD8jQR68af+Vt0DUml6X0tp7O0W2Q9Y9hEfeEL5gTaRI5lH7kqIBxlrRvRhSS5lxXUEb4ps5BQtw61zK5ukgNLRg4NTQI19Y0bvdnBM/uxAzwwZorRErOXRvuxOV8Zqc2yjTjZgZMvr3PWE+nL2ebbOtCEjhkSilLLE7dX0PFceVFtiEsRIZVuBT1xwpFmfrYP/KuLTYU18jMnZObWK7TUN/b8iJRRPxNzetrvxljEbG8l+CZKT2yoo+ahF5Y/M+EyDCJIMnhRM+RLcIwI0/dAyuYjwyv4FGUSxoeubv2TJYWP7qdaji1SE8AQr0gCZgCT934Ys1jmjNDWlB0fmKFKh+trOx52xvyaIS9ZrQ4EOanYh0rcgAzyayjeFEMLwCl2",
     "algorithm":  "RSA-3072-SHA256",
     "downloadUrls":  [
-                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.9.0/RankAS.ACT.dll",
-                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.9.0/RankAS.ACT.dll"
+                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.10.0/RankAS.ACT.dll",
+                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.10.0/RankAS.ACT.dll"
                      ]
 }

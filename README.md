@@ -4,7 +4,7 @@
 
 ## 主要功能
 
-- **A / S 独立双窗 + 内部功能一体**：默认自动添加 `RankA Helper`（整合 A车 / 快捷条 / 狩猎地图 / 工具宏）与 `RankS Helper`（整合 S车 / 快捷条 / 点位中心 / 狩猎地图 / 工具宏）；各自右上角点 `×` 直接隐藏，在 ACT 插件页可一键开关或直达任意模块。
+- **A / S 独立双窗 + A / S 独立快捷条（支持放宏）**：默认自动添加 `RankA Helper`（`A车 / 地图 / 工具`）、`RankS Helper`（`S车 / 点位 / 地图 / 工具`）以及两个独立的快捷悬浮条 `RankA QuickBar` / `RankS QuickBar`；快捷条底部停靠栏点 `＋ 宏` 可放任意系统预设宏或自定义宏并支持左右拖动排序与右键管理；选中怪物、开怪时间、标死推进与宏设置全通道实时同步。各自右上角点 `×` 直接隐藏，ACT 插件页可一键开关。
 - **独立 S 怪触发计数器（默认开启，到图自动弹出）**：进入 21 张有计数 / 危命 / 1h 无失败 / 小异亚追踪项的对应地图自动弹出 `RankS Trigger`，离开自动隐藏；点 `×` 本图不再重复弹出。
 - **狩猎地图自由切换**：打开默认定位玩家当前所在地图；提供自绘「版本 + 地图网格」切换浮层、上/下一张按钮与「回当前」按钮，解决透明窗原生下拉框无法操作的问题。
 - **设置全部移至 ACT 插件页**：皮肤（默认澄澈蓝，可切经典深色 / 典雅白）、窗口与地图底图透明度滑块、录制与联动、发送方式、地图分线均在原生控件页调节并即时同步。
@@ -16,7 +16,7 @@
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\build-release.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.9.0 -Notes "简短说明"
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.10.0 -Notes "简短说明"
 ```
 
 先上传 Release `v<版本>` 附件，再覆盖上传 `main` 分支的 `act-manifest.json` 和 `README.md`。
