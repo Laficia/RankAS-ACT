@@ -17,7 +17,7 @@
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\build-release.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.13.2 -Notes "简短说明"
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.13.3 -Notes "简短说明"
 ```
 
 先上传 Release `v<版本>` 附件，再覆盖上传 `main` 分支的 `act-manifest.json` 和 `README.md`。
