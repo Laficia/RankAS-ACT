@@ -1,16 +1,16 @@
 {
     "schema":  1,
     "product":  "RankAS-ACT",
-    "version":  "2.13.4",
-    "releasedAt":  "2026-12-25T17:14:21.0841394+08:00",
-    "notes":  "移除强制更新停用锁（恢复温和新版提示并自动清理旧版残留锁文件）；修复跨服始终显示出生母服（如宇宙和音）的问题，改用 CurrentWorldID 反查当前服务器并实时跟随跨服。若更新失败，请开启网络代理后重试。",
+    "version":  "2.13.5",
+    "releasedAt":  "2026-12-25T17:22:32.6562329+08:00",
+    "notes":  "首次加载/打开 ACT 时默认隐藏全部悬浮窗（不再自动弹出），请在插件标签页自行点击打开；移除强制更新停用锁；修复跨服始终显示出生母服（如宇宙和音）的问题。若更新失败，请开启网络代理后重试。",
     "fileName":  "RankAS.ACT.dll",
-    "size":  3707904,
-    "sha256":  "C964BE29E079199B3D007CFB0A2E54251AF721ABBBD53DF06C92E72AE16A1AE1",
-    "signature":  "N27XQMsXWNhrqnK1BCS8aV6beGuuTPQLPr6weinC4KeSXlQs+fNXcaBw051Kqy0zK3N7jyqOXHfEm1y4EkMEGNvv30Um1+WK9SRMIj1x/AiFqJtooJKaDn1149gAtRpY4W1fNy4oCdQ4hI20cVMR33RCq2pZECDoBUAiDIHPWGZqS447DD6mcBuVbVgaPWpwBsW5tukckFWage0K8YVtkqTJGJawT29jvcCoFYLAMECvPXQVK1uPwAHA4JX99L/WF+rH+1UUN25LbS0rh+3gGiZzgapqLX6plXX+hNz4RP9TM23alhF0o3EDpPSnCzPi/TxMSKU2FLqKGja5FQzkNoLsHoZyTuiav6CXoVALt0q7gC//JsUjmUPLKpFv3J/XRnWmzgpMNhC6efrjIRdH4/QubT66+6Za5ZIlfyVTSRTc14CYLcMGMUUbBfp9ml4b3NtFccIEY7/A0KAvOt/X6VdiyByXCMVDU/uSg4wd6bKkeKaizIySg/LwfRwXkgfx",
+    "size":  3707392,
+    "sha256":  "6C9AB133D5ABD5AEFAB343F24FA10415DB15C68A2706EEE00635B460F8818F8B",
+    "signature":  "YlXVxRNnzqKZ8b4bTAFoTl9sUGeqL+m/f89oMe6OzmUyadnVgvjig3YDzRXe2qHxyQOaXRwmm8fJ0rDCxTvpBLT27+1EY40R6HL1gLfRzAK++j5MTanMD38F5Efk1O/+O45yhioASppI0RnaA/TZB+LQqt5Hhr28SZSpsCbVCSjHAkrijoG7cOimR8egXBSDfwrZSBU4I6AhOpdkAhpd4Hsp2fkgdEFToK1SmD40RLvUu9/pv0F7hhixKYJicVRy6qOgI9PL7hsXQp2XXSzz+B9jmGMDJ1PBwZEse6S4rmtJ5MjRnXWUw7zAoxAL2oDkdzhhqXq25QhpO9v3pC7Duvc75QGyPTAhe1Il6AsPpyA6SetVcDiYHJguOSXqET2tmsYiZsj/ZSadD6h9BO2khmHgDZp5WVGCmYjqR7+y/Zy+e0qWwIxvo9PJasxlC2pScYFHPuw4C9Bdk9Sl8oYSLqvnZNldTzH6GWNSPHltKZ9ACGDl2XE45gBZizMBa6KI",
     "algorithm":  "RSA-3072-SHA256",
     "downloadUrls":  [
-                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.4/RankAS.ACT.dll",
-                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.4/RankAS.ACT.dll"
+                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.5/RankAS.ACT.dll",
+                         "https://ghfast.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.5/RankAS.ACT.dll"
                      ]
 }
