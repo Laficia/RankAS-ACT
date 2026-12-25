@@ -11,13 +11,13 @@
 - **点击 A/S 怪直接弹开游戏内地图并插红旗**：内置 Native 模块在游戏主线程调用原生 `AgentMap`，无需卫月与鲶鱼精、不发聊天废话，跨小版本自动特征码定位；未就绪或离线自动回退内置 47 图狩猎雷达地图，右键可自由切换游戏内地图或内置地图。
 - **真 `<flag>` 默认自动启用**：自动绑定 ACT 解析插件（`FFXIV_ACT_Plugin`）所选的游戏进程，无需手动点击集成。
 - **流畅交互与低延迟同步**：悬浮窗采用局部脏检查更新、惰性提示框与 GPU 位移定位、帧合批拖拽（列宽 / 车序 / 标签）和离屏静态底图缓存；选行与计数加减即时反馈，标签栏支持滚轮横向滚动；插件页滑块与主题切换低延迟即时同步。
-- **狩猎工具与远程更新**：A 车开录时从雀巢历史补全存活旧点（4A 7.5 小时 / 其他 24 小时，排除已击杀，防 30 分钟内复活）；点位中心两阶段加载与 30 分钟缓存；统一规范 UA 并对请求做整点对齐与全局限流退避；兼容 HHT 与 Arank 分享码；远程更新支持 SHA-256 与 RSA-3072 签名校验（检测到新版后需更新至最新版才可继续使用）。如更新失败，请开启网络代理后重试。
+- **狩猎工具与远程更新**：A 车开录时从雀巢历史补全存活旧点（4A 7.5 小时 / 其他 24 小时，排除已击杀，防 30 分钟内复活）；点位中心两阶段加载与 30 分钟磁盘缓存（挂机 S 默认不再自动翻页扫 `history`）；熊站会话与全部上游缓存均落盘持久化，重启不重拉；统一规范 UA 并禁用离线浏览器裸连雀巢；兼容 HHT 与 Arank 分享码；远程更新支持 SHA-256 与 RSA-3072 签名校验（检测到新版后需更新至最新版才可继续使用）。如更新失败，请开启网络代理后重试。
 
 ## 开发者发版流程
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\build-release.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.13.1 -Notes "简短说明"
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\sign-release.ps1 -Version 2.13.2 -Notes "简短说明"
 ```
 
 先上传 Release `v<版本>` 附件，再覆盖上传 `main` 分支的 `act-manifest.json` 和 `README.md`。
