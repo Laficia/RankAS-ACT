@@ -1,18 +1,18 @@
 {
     "schema":  1,
     "product":  "RankAS-ACT",
-    "version":  "2.13.6",
-    "releasedAt":  "2026-12-25T17:49:18.1532701+08:00",
-    "notes":  "全部悬浮窗右键菜单新增「隐藏此悬浮窗」及关联窗口重开入口；更新源替换掉已失效的 ghfast.top，新增 gh-proxy.com / ghproxy.net / gh.dpik.top / jsDelivr 多节点国内直连镜像。若所有镜像仍失败，请开启网络代理后重试。",
+    "version":  "2.13.7",
+    "releasedAt":  "2026-12-25T17:51:39.1153326+08:00",
+    "notes":  "远程更新改为优先直连 GitHub 官方，8 秒连接超时或失败后自动按序回退 gh-proxy.com / ghproxy.net / gh.dpik.top / jsDelivr 多节点国内镜像；全部悬浮窗右键菜单新增「隐藏此悬浮窗」及关联窗口重开入口。若全部源仍失败，请开启网络代理后重试。",
     "fileName":  "RankAS.ACT.dll",
     "size":  3710976,
-    "sha256":  "B19A8E40AF9C1AE3955EFA7A59C823FAB6D094F8F07BF99B5E0CE56C60D6251C",
-    "signature":  "ewhtICth3WZDQHNTuzlQ2WcWK914rzS/6uz9fTTkT86c0D/bwwgk7eqoxTMmIi5N+8xaCmlg0VtuRt69xYPeUHrl1qi2ev4lWcFfKTjquhrPKEkdkHB7pHOzNlOmRvRb+EwhEZMEXfrOx3QjIAl/XsC0RkWRDZW23J1lDS39Won4XB+kaibjTdnoD6HiYJIOjHcgrnKqKfwaz7J3NjH5I77jbvYDI9bgSX6pq6QswppMd7XRzzpH8AfmbjdoK4tt3G9TqiQWxQq4e8Gy814r9yYE1T+W774rhN8NopK2cutdV+RXXkASlwYThIAwgZefk6WTSzl6x0MAzoTxsw4DPMxIsCN7QeY5jdC8ZqT2744AVqTt/Kbfn/eHC2wmDRLty3wB3uTJm036oedhM2GeKUzWq7K53ReuVSK57gPQf3Q4s7cH9jqLRwwxcExl3uY3T3G2yxgQpECEbeCJAWt/DBz8YCLhiikh4UQQ49mIzqT/wbS4cquX9AYl23LGVxPh",
+    "sha256":  "C9DF94C688D1CD1B71790A330E08B0F258F1DBD2472AFEA41C7BD72072532321",
+    "signature":  "NOjPytH8UL0iz2mJy5VCV/oZUKjuyz7ULucclhxPgptgLEcpp2NkECXgx6FGwa112WZy4H2R+rhzryOa+ori/REZICGihqfCPaKq6BlDydXnF1ZJe+5mccmSvF6QLGjPpBYHQMPaY4WJMrckOVeSBI1X9v1Sd2zMw5ctBSSNj+4agIFlHSd5JlAQQU1HTxSqL9m+VLri0kA0qAcYdDSXUh7JLL0GoQwamOk2sGfh0rivbrEGrpC/FbxP3lyCsQ7qEvlPNX86mAruM6dDGJ4nukwh8QRzbnHmj7AE+dshhqIgsC5p8Jg9r+MhALNG517tFDfI/zFE+z9UGCHIG78kJ0jdje/NSmf3JxRZn5EaqaeWf9LS6ilXjkoNTIjFRZtFTkkHIvuFXxoek8gUFPnU7XkL2aKkvCF2iHVfxM68z069BMVyB8wUa5+f3QMAH4jl/kPIzbqLhVyICsR2e22uOV8/qPPvHwSih9ZG3y76Okpjo/6uX3peZNd/bnls4Q62",
     "algorithm":  "RSA-3072-SHA256",
     "downloadUrls":  [
-                         "https://gh-proxy.com/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.6/RankAS.ACT.dll",
-                         "https://ghproxy.net/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.6/RankAS.ACT.dll",
-                         "https://gh.dpik.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.6/RankAS.ACT.dll",
-                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.6/RankAS.ACT.dll"
+                         "https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.7/RankAS.ACT.dll",
+                         "https://gh-proxy.com/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.7/RankAS.ACT.dll",
+                         "https://ghproxy.net/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.7/RankAS.ACT.dll",
+                         "https://gh.dpik.top/https://github.com/Laficia/RankAS-ACT/releases/download/v2.13.7/RankAS.ACT.dll"
                      ]
 }
